@@ -1,0 +1,44 @@
+menu "Huawei Cloud IoTDA"
+
+    config HUAWEI_CLOUD_ENABLED
+        bool "Enable Huawei Cloud IoTDA"
+        default y
+
+    config HUAWEI_CLOUD_SERVER_ADDR
+        string "MQTT server address"
+        default "5039e85ac0.st1.iotda-device.cn-north-4.myhuaweicloud.com"
+        depends on HUAWEI_CLOUD_ENABLED
+        help
+            IoTDA device MQTT address from Huawei Cloud console.
+            Found in device details page under "Device Access Address".
+
+    config HUAWEI_CLOUD_DEVICE_ID
+        string "Device ID"
+        default "6a129c53cbb0cf6bb95df6cf_esp32p4_guide_001"
+        depends on HUAWEI_CLOUD_ENABLED
+        help
+            Full device ID from IoTDA console (includes project ID prefix).
+
+    config HUAWEI_CLOUD_DEVICE_SECRET
+        string "Device Secret"
+        default "cd00dd2cd86a7de7bbdd"
+        depends on HUAWEI_CLOUD_ENABLED
+        help
+            Device secret from IoTDA console (used for HMAC-SHA256 password computation).
+            For "密钥认证" mode: MQTT password = Base64(HMAC-SHA256(secret, timestamp)).
+
+    config HUAWEI_CLOUD_REPORT_INTERVAL_S
+        int "Property report interval (seconds)"
+        default 3
+        range 1 3600
+        depends on HUAWEI_CLOUD_ENABLED
+
+    config HUAWEI_CLOUD_USE_TLS
+        bool "Use TLS (port 8883)"
+        default n
+        depends on HUAWEI_CLOUD_ENABLED
+        help
+            When enabled, connects via MQTTS on port 8883.
+            Otherwise uses MQTT on port 1883.
+
+endmenu

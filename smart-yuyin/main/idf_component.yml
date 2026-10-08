@@ -1,0 +1,22 @@
+## IDF Component Manager Manifest File
+dependencies:
+  ## Required IDF version
+  idf:
+    version: '>=4.1.0'
+  # # Put list of dependencies here
+  # # For components maintained by Espressif:
+  # component: "~1.0.0"
+  # # For 3rd party components:
+  # username/component: ">=1.0.0,<2.0.0"
+  # username2/component2:
+  #   version: "~1.0.0"
+  #   # For transient dependencies `public` flag can be set.
+  #   # `public` flag doesn't have an effect dependencies of the `main` component.
+  #   # All dependencies of `main` are public by default.
+  #   public: true
+  # Sensor collection and ESP32-P4 hosted WiFi dependencies. Cloud upload stays disabled.
+  esp-idf-lib/dht: ^1.2.0
+  esp-idf-lib/mpu6050: ^2.1.9
+  espressif/esp_hosted: "~0.0.9"
+  espressif/esp_wifi_remote: "~0.4.0"
+  espressif/led_strip: "^3.0.0"

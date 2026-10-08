@@ -1,0 +1,23 @@
+menu "YDLIDAR Configuration"
+
+    config YDLIDAR_UART_PORT
+        int "UART Port Number"
+        default 1
+        range 0 3
+        help
+            UART port for receiving YDLIDAR X2 data.
+
+    config YDLIDAR_RX_PIN
+        int "UART RX GPIO Pin"
+        default 27
+        range 0 53
+        help
+            GPIO pin for UART RX (connect to YDLIDAR X2 TX pin).
+
+    config YDLIDAR_BAUD_RATE
+        int "UART Baud Rate"
+        default 115200
+        help
+            YDLIDAR X2 default baud rate is 115200.
+
+endmenu

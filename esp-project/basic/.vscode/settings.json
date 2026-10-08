@@ -1,0 +1,18 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "c:\\Users\\ssk\\Desktop\\esp\\esp-idf\\v6.0\\esp-idf",
+  "idf.pythonInstallPath": "c:\\Users\\ssk\\Desktop\\esp\\tools\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32p4-builtin.cfg"
+  ],
+  "idf.toolsPathWin": "c:\\Users\\ssk\\Desktop\\esp\\tools",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32p4"
+  },
+  "clangd.path": "c:\\Users\\ssk\\Desktop\\esp\\tools\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\ssk\\Desktop\\esp-project\\basic\\build"
+  ]
+}

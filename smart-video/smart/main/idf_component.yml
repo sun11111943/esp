@@ -1,0 +1,9 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf:
+    version: '>=5.0.0'
+  espressif/esp_hosted: "~0.0.9"
+  espressif/esp_wifi_remote: "~0.4.0"
+  esp-idf-lib/dht: ^1.2.0
+  esp-idf-lib/mpu6050: ^2.1.9
+  espressif/esp_cam_sensor: "^0.5.1"

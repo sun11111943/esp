@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:wiki.sipeed.com)",
+      "Bash(python \"C:\\\\Users\\\\ssk\\\\Desktop\\\\Espressif\\\\frameworks\\\\esp-idf-v5.4\\\\tools\\\\idf.py\" build)"
+    ]
+  }
+}

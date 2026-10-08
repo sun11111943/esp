@@ -1,0 +1,6 @@
+dependencies:
+  espressif/esp_websocket_client: "*"
+  espressif/esp-sr: "*"
+  espressif/esp_codec_dev: "~1.3.0"
+  idf:
+    version: ">=5.3"

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmake --version)",
+      "Bash(ls \"D:/ESP-Project/smart/\" 2>/dev/null || echo \"D:/ESP-Project/smart/ does not exist\")",
+      "Read(//d/ESP-Project/**)",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/espressif/esp_codec_dev/refs/heads/master/codec/es8311/es8311.c\")",
+      "Bash(curl -sL \"https://api.github.com/repos/espressif/esp_codec_dev/contents/codec/es8311\")",
+      "Bash(curl -sL \"https://api.github.com/search/code?q=es8311_init+org:espressif+language:c\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(i['repository']['full_name'], i['path']\\) for i in d.get\\('items',[]\\)]\")",
+      "Bash(curl -sL \"https://raw.githubusercontent.com/espressif/esp-box/master/components/bsp/codec/es8311.c\")"
+    ]
+  }
+}
